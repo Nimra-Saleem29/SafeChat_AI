@@ -1,0 +1,25 @@
+.venv/
+__pycache__/
+*.py[cod]
+
+backend/__pycache__/
+backend/**/__pycache__/
+
+frontend/node_modules/
+frontend/dist/
+whatsapp/node_modules/
+
+*.log
+*.out
+*.err
+
+.pytest_cache/
+
+safechat.db
+whatsapp/auth/
+whatsapp/auth_8002/
+whatsapp/auth-stale-*/
+whatsapp messages.txt
+.easyocr-home/
+backend/.env
+whatsapp/.env
